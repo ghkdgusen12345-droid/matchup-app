@@ -1,0 +1,6 @@
+{
+  "name": "MatchUp",
+  "description": "청년들을 위한 맞춤 정책 매칭 및 자격 분석 서비스",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

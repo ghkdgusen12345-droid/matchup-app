@@ -1,0 +1,41 @@
+@import url('https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600;700;800&family=Inter:wght@400;500;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Hanken Grotesk", "Inter", ui-sans-serif, system-ui, sans-serif;
+  
+  --color-background: #fcf8ff;
+  --color-on-background: #181445;
+  --color-primary: #270e77;
+  --color-on-primary: #ffffff;
+  --color-primary-container: #3d2c8d;
+  --color-on-primary-container: #aa9bff;
+  --color-secondary: #6b4bad;
+  --color-on-secondary: #ffffff;
+  --color-secondary-container: #b897ff;
+  --color-on-secondary-container: #49278a;
+  --color-surface: #fcf8ff;
+  --color-on-surface: #181445;
+  --color-on-surface-variant: #484552;
+  --color-surface-container-lowest: #ffffff;
+  --color-surface-container-low: #f6f2ff;
+  --color-surface-container: #efebff;
+  --color-surface-container-high: #e9e5ff;
+  --color-surface-container-highest: #e3dfff;
+  --color-outline: #797583;
+  --color-outline-variant: #c9c4d4;
+  --color-error: #ba1a1a;
+  --color-error-container: #ffdad6;
+  --color-on-error-container: #93000a;
+  --color-primary-fixed: #e5deff;
+  --color-on-primary-fixed: #1a0063;
+}
+
+@layer base {
+  body {
+    background-color: var(--color-background);
+    color: var(--color-on-background);
+    font-family: var(--font-sans);
+  }
+}
+
